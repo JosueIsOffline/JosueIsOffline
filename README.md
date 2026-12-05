@@ -48,7 +48,7 @@ Lifelong learner, problem solver, and always looking for ways to **build scalabl
  - [EidanT/ShiftAI](https://github.com/EidanT/ShiftAI) ↺ (4 months ago)
  - [JosueIsOffline/leetcode-journey](https://github.com/JosueIsOffline/leetcode-journey) ↺ (4 months ago)
  - [JosueIsOffline/machuca-countdown](https://github.com/JosueIsOffline/machuca-countdown) ↺ (6 months ago)
- - [Davidpedo123/Smartflow](https://github.com/Davidpedo123/Smartflow) - Proyecto Final Programación Paralela - Descomposición de Datos ↺ (11 months ago)
+ - [Davidpedo123/Smartflow](https://github.com/Davidpedo123/Smartflow) - Proyecto Final Programación Paralela - Descomposición de Datos ↺ (1 year ago)
 
 ## 🔨 Latest Pull Requests I published
 
