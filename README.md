@@ -45,7 +45,7 @@ Lifelong learner, problem solver, and always looking for ways to **build scalabl
 ## 🔥 What I'm Cooking Lately
 
  - [JosueIsOffline/itla-plus](https://github.com/JosueIsOffline/itla-plus) - Un userscript para automatizar el proceso de inicio de sesión en la plataforma virtual del ITLA (Instituto Tecnológico de Las Américas). ↺ (3 months ago)
- - [EidanT/ShiftAI](https://github.com/EidanT/ShiftAI) ↺ (4 months ago)
+ - [EidanT/ShiftAI](https://github.com/EidanT/ShiftAI) ↺ (5 months ago)
  - [JosueIsOffline/leetcode-journey](https://github.com/JosueIsOffline/leetcode-journey) ↺ (5 months ago)
  - [JosueIsOffline/machuca-countdown](https://github.com/JosueIsOffline/machuca-countdown) ↺ (6 months ago)
 
